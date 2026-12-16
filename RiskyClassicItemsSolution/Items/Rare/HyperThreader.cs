@@ -15,11 +15,11 @@ namespace ClassicItemsReturns.Items.Rare
 {
     public class HyperThreader : ItemBase<HyperThreader>
     {
-        float chance = 100;
+        internal float chance = 100;
         float damageCoeff = 0.8f;
         float bounceRange = 30f;
-        int bounceCount = 2;
-        int bounceCountPerStack = 1;
+        internal int bounceCount = 2;
+        internal int bounceCountPerStack = 1;
         public static GameObject orbEffect;
         public static NetworkSoundEventDef procSound;
 

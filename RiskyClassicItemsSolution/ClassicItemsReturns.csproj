@@ -160,6 +160,10 @@
     <Reference Include="RiskOfOptions">
       <HintPath>lib\RiskOfOptions.dll</HintPath>
     </Reference>
+    <Reference Include="LookingGlass">
+      <HintPath>libs\SoftDependencies\LookingGlass.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="RiskyMod">
       <HintPath>libs\SoftDependencies\RiskyMod.dll</HintPath>
     </Reference>

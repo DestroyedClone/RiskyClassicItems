@@ -14,8 +14,8 @@ namespace ClassicItemsReturns.Items.Common
 
         public override string ItemLangTokenName => "MYSTERIOUSVIAL";
 
-        private float regen = 1f;
-        private float regenPerStack = 1f;
+        internal float regen = 1f;
+        internal float regenPerStack = 1f;
 
         public override object[] ItemFullDescriptionParams => new object[]
         {

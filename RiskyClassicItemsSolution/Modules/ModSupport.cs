@@ -22,6 +22,10 @@ namespace ClassicItemsReturns.Modules
                 ModCompatAssistManager.Init();
             }
             LinearDamage.loaded = BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey(LinearDamage.guid);
+            if (BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey(LookingGlassCompat.guid))
+            {
+                LookingGlassCompat.Init();
+            }
         }
 
         internal class LinearDamage

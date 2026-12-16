@@ -85,7 +85,8 @@ namespace ClassicItemsReturns.Items.Rare
         {
             orig(self);
 
-            if (!NetworkClient.active) return;
+            //Buffs can be removed from destroyed bodies (e.g. Jailer drones letting go of a dead target)
+            if (!NetworkClient.active || !self) return;
             if (self.HasBuff(Buffs.HitListEnemyMarker))
             {
                 var controller = self.GetComponent<BodyHitListMarkerController>();
