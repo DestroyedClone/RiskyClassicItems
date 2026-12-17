@@ -1,3 +1,6 @@
+- `3.8.1`
+	- Added LookingGlass support, fixed Hit List NRE. (Thanks Phreel!)
+
 - `3.8.0`
 	- Updated a bunch of models (Thanks FORCED_REASSEMBLY!)
 
