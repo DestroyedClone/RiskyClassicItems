@@ -17,8 +17,8 @@ namespace ClassicItemsReturns.Items.Common
 
         public override string ItemLangTokenName => "BITTERROOT";
 
-        private float maxHealthMultiplier = 0.08f;
-        private float maxHealthMultiplierStack = 0.08f;
+        internal float maxHealthMultiplier = 0.08f;
+        internal float maxHealthMultiplierStack = 0.08f;
 
         public override object[] ItemFullDescriptionParams => new object[]
         {

@@ -14,7 +14,7 @@ namespace ClassicItemsReturns.Items.Rare
 
         public override string ItemLangTokenName => "PERMAFROST";
 
-        private float procChancePercentage = 3f;
+        internal float procChancePercentage = 3f;
 
         public override object[] ItemFullDescriptionParams => new object[]
         {

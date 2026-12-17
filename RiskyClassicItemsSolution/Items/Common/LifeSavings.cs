@@ -12,9 +12,9 @@ namespace ClassicItemsReturns.Items.Common
 {
     public class LifeSavings : ItemBase<LifeSavings>
     {
-        int gold = 1;
-        int goldStack = 1;
-        float intervalSeconds = 3;
+        internal int gold = 1;
+        internal int goldStack = 1;
+        internal float intervalSeconds = 3;
         public override string ItemName => "Life Savings";
 
         public override string ItemLangTokenName => "LIFESAVINGS";
