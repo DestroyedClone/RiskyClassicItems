@@ -61,7 +61,7 @@ namespace ClassicItemsReturns.Items.Common
             bannedSceneDefNames = cfgBannedSceneNames.Value.Split(',');
             for (int i = 0; i < bannedSceneDefNames.Length; i++)
             {
-                bannedSceneDefNames[i].Equals(bannedSceneDefNames[i].Trim());
+                bannedSceneDefNames[i] = bannedSceneDefNames[i].Trim();
             }
             bannedSceneDefNames = bannedSceneDefNames.Where(str => str != null && str.Length > 0).ToArray();
         }
