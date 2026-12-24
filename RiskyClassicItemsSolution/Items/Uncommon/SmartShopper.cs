@@ -66,7 +66,7 @@ namespace ClassicItemsReturns.Items.Uncommon
 
                 if (penniesEnabled)
                 {
-                    craftable.recipes.Append(new Recipe()
+                    craftable.recipes = craftable.recipes.Append(new Recipe()
                     {
                         amountToDrop = 1,
                         ingredients = new RecipeIngredient[]
@@ -85,7 +85,7 @@ namespace ClassicItemsReturns.Items.Uncommon
 
                 if (savingsEnabled)
                 {
-                    craftable.recipes.Append(new Recipe()
+                    craftable.recipes = craftable.recipes.Append(new Recipe()
                     {
                         amountToDrop = 1,
                         ingredients = new RecipeIngredient[]
