@@ -1106,7 +1106,7 @@ namespace ClassicItemsReturns.Items.NoTier
                 }
                 else
                 {
-                    ItemHelpers.StackingLinear(stack, ArmsRace.Instance.missileCount, ArmsRace.Instance.missileCountPerStack);
+                    missilesPerBarrage = ItemHelpers.StackingLinear(stack, ArmsRace.Instance.missileCount, ArmsRace.Instance.missileCountPerStack);
                 }
             }
 
