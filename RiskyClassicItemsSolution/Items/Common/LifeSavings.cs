@@ -95,7 +95,7 @@ namespace ClassicItemsReturns.Items.Common
                     stopwatch = Instance.intervalSeconds;
 
                     int moneyToGive = Utils.ItemHelpers.StackingLinear(stack, Instance.gold, Instance.goldStack);
-                    if (Run.instance && Run.instance.stageClearCount >= 0)
+                    if (scaleWithTime.Value && Run.instance && Run.instance.stageClearCount >= 0)
                     {
                         moneyToGive *= (Run.instance.stageClearCount + 1);
                     }
