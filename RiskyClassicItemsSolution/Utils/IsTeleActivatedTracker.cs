@@ -42,7 +42,7 @@ namespace ClassicItemsReturns.Utils
         private void WakeController_InitializeWake(On.RoR2.WakeController.orig_InitializeWake orig, WakeController self)
         {
             orig(self);
-            teleporterActivated = true;
+            OnTPActivated();
         }
 
         private void MeridianEventStart_OnEnter1(On.EntityStates.MeridianEvent.MeridianEventStart.orig_OnEnter orig, EntityStates.MeridianEvent.MeridianEventStart self)
