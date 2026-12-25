@@ -113,12 +113,9 @@ namespace ClassicItemsReturns.Items.Common
                 var itemCount = GetCount(obj.attackerMaster);
                 if (itemCount > 0)
                 {
-                    int currentBuffs = obj.attackerBody.GetBuffCount(Buffs.BitterRootBuff);
-                    if (currentBuffs > 0) obj.attackerBody.ClearTimedBuffs(Buffs.BitterRootBuff);
-                    for (int i = 0; i < currentBuffs + 1; i++)
-                    {
-                        obj.attackerBody.AddTimedBuff(Buffs.BitterRootBuff, ItemHelpers.StackingLinear(itemCount, alt_duration, alt_durationStack));
-                    }
+                    float buffDuration = ItemHelpers.StackingLinear(itemCount, alt_duration, alt_durationStack);
+                    ItemHelpers.RefreshTimedBuffs(obj.attackerBody, Buffs.BitterRootBuff, buffDuration);
+                    obj.attackerBody.AddTimedBuff(Buffs.BitterRootBuff, buffDuration);
                 }
             }
         }
@@ -134,12 +131,9 @@ namespace ClassicItemsReturns.Items.Common
             int itemCount = attackerInventory.GetItemCountEffective(ItemDef);
             if (itemCount > 0 && attackerBody != killerBody)
             {
-                int currentBuffs = attackerBody.GetBuffCount(Buffs.BitterRootBuff);
-                if (currentBuffs > 0) attackerBody.ClearTimedBuffs(Buffs.BitterRootBuff);
-                for (int i = 0; i < currentBuffs + 1; i++)
-                {
-                    attackerBody.AddTimedBuff(Buffs.BitterRootBuff, ItemHelpers.StackingLinear(itemCount, alt_duration, alt_durationStack));
-                }
+                float buffDuration = ItemHelpers.StackingLinear(itemCount, alt_duration, alt_durationStack);
+                ItemHelpers.RefreshTimedBuffs(attackerBody, Buffs.BitterRootBuff, buffDuration);
+                attackerBody.AddTimedBuff(Buffs.BitterRootBuff, buffDuration);
             }
         }
     }

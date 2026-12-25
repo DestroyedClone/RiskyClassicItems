@@ -88,7 +88,7 @@ namespace ClassicItemsReturns.Items.Rare
                 dotIndex = Dots.Thallium.CIR_ThalliumDotIndex,
                 maxStacksFromAttacker = new uint?(1U),
                 victimObject = victimBody.gameObject,
-                duration = duration,
+                duration = totalDuration,
             };
             DotController.InflictDot(ref inflictDotInfo);
         }

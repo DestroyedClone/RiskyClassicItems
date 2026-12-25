@@ -61,7 +61,7 @@ namespace ClassicItemsReturns.Items.Common
             bannedSceneDefNames = cfgBannedSceneNames.Value.Split(',');
             for (int i = 0; i < bannedSceneDefNames.Length; i++)
             {
-                bannedSceneDefNames[i].Equals(bannedSceneDefNames[i].Trim());
+                bannedSceneDefNames[i] = bannedSceneDefNames[i].Trim();
             }
             bannedSceneDefNames = bannedSceneDefNames.Where(str => str != null && str.Length > 0).ToArray();
         }
@@ -95,7 +95,7 @@ namespace ClassicItemsReturns.Items.Common
                     stopwatch = Instance.intervalSeconds;
 
                     int moneyToGive = Utils.ItemHelpers.StackingLinear(stack, Instance.gold, Instance.goldStack);
-                    if (Run.instance && Run.instance.stageClearCount >= 0)
+                    if (scaleWithTime.Value && Run.instance && Run.instance.stageClearCount >= 0)
                     {
                         moneyToGive *= (Run.instance.stageClearCount + 1);
                     }

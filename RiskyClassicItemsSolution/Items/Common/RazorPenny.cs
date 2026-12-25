@@ -63,7 +63,7 @@ namespace ClassicItemsReturns.Items.Common
             if (disableInBazaar.Value && SceneCatalog.GetSceneDefForCurrentScene() == ClassicItemsReturnsPlugin.bazaarScene) return;
 
             int moneyToGive = goldOnHit;
-            if (Run.instance && Run.instance.stageClearCount >= 0)
+            if (scaleWithTime.Value && Run.instance && Run.instance.stageClearCount >= 0)
             {
                 moneyToGive *= (Run.instance.stageClearCount + 1);
             }

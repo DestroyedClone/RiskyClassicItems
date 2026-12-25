@@ -134,7 +134,7 @@ namespace ClassicItemsReturns.Items.Rare
                 craftable.recipes = new Recipe[0];
                 if (amethyst)
                 {
-                    craftable.recipes.Append(new Recipe()
+                    craftable.recipes = craftable.recipes.Append(new Recipe()
                     {
                         amountToDrop = 1,
                         ingredients = new RecipeIngredient[]
@@ -152,7 +152,7 @@ namespace ClassicItemsReturns.Items.Rare
                 }
                 if (snakeEyes)
                 {
-                    craftable.recipes.Append(new Recipe()
+                    craftable.recipes = craftable.recipes.Append(new Recipe()
                     {
                         amountToDrop = 1,
                         ingredients = new RecipeIngredient[]
