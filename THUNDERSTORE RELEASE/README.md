@@ -69,6 +69,7 @@ This mod adds items and equipment from Risk of Rain and Risk of Rain Returns.
 - KomradeSpectre: ItemModBoilerplate
 - whitedude: Artifact of Clovers
 - Phreel: LookingGlass support and bugfixing
+- saulcapital: Bugfixing
 - Models from FORCED_REASSEMBLY, redacted, Glasus, hollowman104
 
 ## Translation Credits

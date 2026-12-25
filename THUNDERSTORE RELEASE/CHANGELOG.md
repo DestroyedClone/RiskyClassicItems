@@ -1,3 +1,12 @@
+- `3.8.2`
+- Bunch of bugfixes from saulcapital
+	- Fixed Wicked Ring and Smart Shopper recipes not loading.
+	- Fixed Life Savings and Razor Penny scale with time config option getting ignored.
+	- Fixed an issue with Life Savings banned scene parsing.
+	- Fixed Wake Event not immediately triggering "On TP Activated" effects.
+	- Fixed an oversight with Arms Race missile count calculations on drones without an owner.
+	- Bitter Root runs better at high stacks.
+
 - `3.8.1`
 	- Added LookingGlass support, fixed Hit List NRE. (Thanks Phreel!)
 
